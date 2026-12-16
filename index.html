@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>직무레벨 위키</title>
+<link rel="stylesheet" href="app.css?v=mxpwegui">
+</head>
+<body>
+<div id="login" class="login">
+  <form id="lf" class="card" autocomplete="off">
+    <div class="ttl">직무레벨 위키</div>
+    <div id="pick" class="pick" hidden>
+      <div class="dsc">보려는 화면을 고르세요.</div>
+      <button id="pm" type="button">구성원용<span>로그인 없이 바로 보기</span></button>
+      <button id="pl" type="button" class="sec">리더 및 관리자용<span>발급받은 아이디·비밀번호로 로그인</span></button>
+    </div>
+    <div id="lgn">
+    <div class="dsc">발급받은 아이디와 비밀번호로 로그인하세요.<br>권한이 있는 페이지만 열립니다.</div>
+    <label>아이디<input id="uid" autocomplete="username" required></label>
+    <label>비밀번호<input id="upw" type="password" autocomplete="current-password" required></label>
+    <label id="rem" class="rem" hidden><input id="remc" type="checkbox" checked> 이 Claude 계정에서 다음부터 자동 로그인</label>
+    <button id="go" type="submit">로그인</button>
+    <button id="auto" class="auto" type="button" hidden></button>
+    <button id="pb" class="back" type="button" hidden>← 처음 화면으로</button>
+    </div>
+    <div id="msg" class="msg" role="alert"></div>
+    <div class="foot">내부 전용 자료입니다. 아이디·비밀번호를 다른 사람과 공유하지 마세요.</div>
+  </form>
+</div>
+<div id="app" class="wrap" hidden>
+  <nav id="nav"></nav>
+  <main>
+    <div id="who" class="who"></div>
+    <div id="view"></div>
+  </main>
+</div>
+<div id="wm" class="wm" aria-hidden="true"></div>
+<script src="roster.js?v=mxpwegui"></script>
+<script src="xlsx.js?v=mxpwegui"></script>
+<script src="app.js?v=mxpwegui"></script>
+</body>
+</html>
